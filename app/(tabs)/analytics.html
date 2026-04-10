@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#005236",
+                        "on-error": "#690005",
+                        "error-container": "#93000a",
+                        "surface-bright": "#33394c",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "surface-container-lowest": "#070d1f",
+                        "outline-variant": "#3c4a42",
+                        "on-secondary": "#233144",
+                        "surface": "#0c1324",
+                        "primary": "#4edea3",
+                        "surface-tint": "#4edea3",
+                        "inverse-primary": "#006c49",
+                        "primary-container": "#10b981",
+                        "on-secondary-container": "#abb9d1",
+                        "outline": "#86948a",
+                        "on-surface-variant": "#bbcabf",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "secondary-fixed": "#d5e3fc",
+                        "primary-fixed-dim": "#4edea3",
+                        "error": "#ffb4ab",
+                        "primary-fixed": "#6ffbbe",
+                        "on-tertiary": "#2d3133",
+                        "inverse-surface": "#dce1fb",
+                        "background": "#0c1324",
+                        "inverse-on-surface": "#2a3043",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "on-background": "#dce1fb",
+                        "secondary": "#b9c7df",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "tertiary-fixed": "#e0e3e5",
+                        "on-tertiary-container": "#36393b",
+                        "on-primary-container": "#00422b",
+                        "on-surface": "#dce1fb",
+                        "on-primary-fixed": "#002113",
+                        "surface-dim": "#0c1324",
+                        "surface-container": "#191f31",
+                        "surface-container-low": "#151b2d",
+                        "on-tertiary-fixed": "#191c1e",
+                        "surface-container-highest": "#2e3447",
+                        "on-primary": "#003824",
+                        "tertiary-container": "#a0a3a5",
+                        "surface-variant": "#2e3447",
+                        "tertiary": "#c4c7c9",
+                        "secondary-container": "#3c4a5e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #0c1324; color: #dce1fb; -webkit-font-smoothing: antialiased; }
+        .glass-panel { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .inner-shadow { box-shadow: inset 2px 2px 5px rgba(0,0,0,0.4), inset -2px -2px 5px rgba(255,255,255,0.05); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0c1324]/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 shadow-[-4px_-4px_12px_rgba(51,57,76,0.1)]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#4edea3]">menu</span>
+<h1 class="font-['Inter'] font-bold text-lg tracking-tight">Insights</h1>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-outline-variant/30 overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="minimalist stylized portrait of a professional male user in a sleek dark turtleneck with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrz9QsW1sgqQdv0EjXBcy5uPWF5bdAp3MlfOMlqYChyPwg15pDVnZMjrWU4Bi6IXYT5YXzng6L7pccVYm-xUDCJr4lht9bXhLzk0yctA1FGp5kyBc17rbcOgDJvJ5TId7_LPz2RAyv5j7HsTbqsYyg53tAiN9y3NLC3BqJn8j5qpCF3e7Sb7NBOYIsbbvaURu1jFip1cpGr8dcA7NoA8EhJsMcIU_H16OyAD_Nx_1uaoy75xqyFoBSdG6cD-d8vywypuaUeQKuhKFd"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 space-y-6 max-w-2xl mx-auto">
+<!-- Time Filter Segmented Control -->
+<section class="flex p-1.5 bg-surface-container-low rounded-xl">
+<button class="flex-1 py-2 text-sm font-medium text-[#bbcabf] hover:text-[#4edea3] transition-colors">Weekly</button>
+<button class="flex-1 py-2 text-sm font-bold text-[#4edea3] bg-surface-container-high rounded-lg shadow-inner">Monthly</button>
+<button class="flex-1 py-2 text-sm font-medium text-[#bbcabf] hover:text-[#4edea3] transition-colors">Custom Range</button>
+</section>
+<!-- Distance Analytics Card -->
+<div class="bg-surface-container-low rounded-[1.5rem] p-6 glass-panel relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-primary text-6xl">timeline</span>
+</div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-6">
+<div>
+<p class="text-on-surface-variant text-sm font-medium mb-1">Distance Traveled</p>
+<h2 class="text-3xl font-black text-on-surface tracking-tighter">1,284 <span class="text-lg font-normal text-on-surface-variant">km</span></h2>
+</div>
+<div class="flex items-center gap-1 bg-primary/10 text-primary px-2 py-1 rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                        12.4%
+                    </div>
+</div>
+<!-- Visual Mock of a Line Graph -->
+<div class="h-32 w-full flex items-end gap-1.5 mt-4">
+<div class="flex-1 bg-surface-container-highest rounded-t-sm h-[30%] opacity-30"></div>
+<div class="flex-1 bg-surface-container-highest rounded-t-sm h-[45%] opacity-30"></div>
+<div class="flex-1 bg-surface-container-highest rounded-t-sm h-[60%] opacity-30"></div>
+<div class="flex-1 bg-primary-container h-[85%] rounded-t-sm shadow-[0_0_15px_rgba(78,222,163,0.3)]"></div>
+<div class="flex-1 bg-primary-container h-[70%] rounded-t-sm shadow-[0_0_15px_rgba(78,222,163,0.2)]"></div>
+<div class="flex-1 bg-primary h-[95%] rounded-t-sm shadow-[0_0_20px_rgba(78,222,163,0.4)]"></div>
+<div class="flex-1 bg-primary h-[80%] rounded-t-sm shadow-[0_0_15px_rgba(78,222,163,0.3)]"></div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">
+<span>Week 1</span>
+<span>Week 2</span>
+<span>Week 3</span>
+<span>Current</span>
+</div>
+</div>
+</div>
+<!-- Fare Analytics Card (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-surface-container-low rounded-[1.5rem] p-6 glass-panel">
+<p class="text-on-surface-variant text-sm font-medium mb-4">Fare Distribution</p>
+<div class="relative w-32 h-32 mx-auto">
+<!-- Fake Donut Chart via Conic Gradient -->
+<div class="w-full h-full rounded-full" style="background: conic-gradient(#4edea3 0% 65%, #10b981 65% 85%, #2e3447 85% 100%);"></div>
+<div class="absolute inset-4 bg-surface-container-low rounded-full flex flex-col items-center justify-center">
+<span class="text-xs text-on-surface-variant">Total</span>
+<span class="text-sm font-bold">$482</span>
+</div>
+</div>
+<div class="mt-6 space-y-2">
+<div class="flex justify-between items-center text-xs">
+<span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-primary"></span> Regulars</span>
+<span class="font-bold text-on-surface">65%</span>
+</div>
+<div class="flex justify-between items-center text-xs">
+<span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-primary-container"></span> Ad-hoc</span>
+<span class="font-bold text-on-surface">20%</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high rounded-[1.5rem] p-6 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-3xl mb-2">savings</span>
+<h3 class="text-xl font-bold">Fuel Savings</h3>
+<p class="text-on-surface-variant text-sm mt-1">Estimated monthly reduction</p>
+</div>
+<div class="mt-4">
+<span class="text-2xl font-black text-primary">$124.50</span>
+<div class="w-full bg-surface-container-highest h-1 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary h-full w-[72%] shadow-[0_0_8px_#4edea3]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Passenger Wise Breakdown -->
+<section class="space-y-4">
+<div class="flex justify-between items-center px-2">
+<h3 class="text-lg font-bold tracking-tight">Passenger Activity</h3>
+<span class="material-symbols-outlined text-on-surface-variant">filter_list</span>
+</div>
+<div class="space-y-3">
+<!-- Passenger Item -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-4 hover:bg-surface-container-high transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest overflow-hidden p-1 border border-outline-variant/20">
+<img alt="Passenger avatar" class="w-full h-full object-contain" data-alt="minimalist aesthetic 3D clay doll-head avatar of a man with glasses and short hair on a neutral navy background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkPT188Uiwdm5L3yyZOA9zV234_50WsZqsvmCGr6a8I12E7ThrKU5xXd66nYM81CRqTtgwxKAQyHiQ5fJ6c4HpDG58DwEreYQ6zDSqBXZkbQreY_u5gBT_p_GN7uQkuW5TIJJzGP3n8uBzoX5jTS1JQVxI1FTjMdg9vko9dGQF5uiR2J0oH00e6b5-TDXT4CSc5BItqkcbi-vChFIglJqB7c3ThQ65Mx60ME5yD5fYLxS0b6auWYucU9GtATkxp9vzFeYFhxM7tmBJ"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Marcus Chen</h4>
+<div class="flex gap-4 mt-1">
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Fare: <span class="text-on-surface">$142.00</span></span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Attendance: <span class="text-primary">98%</span></span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+<!-- Passenger Item -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-4 hover:bg-surface-container-high transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest overflow-hidden p-1 border border-outline-variant/20">
+<img alt="Passenger avatar" class="w-full h-full object-contain" data-alt="minimalist aesthetic 3D clay doll-head avatar of a woman with braided hair and a bright smile on a neutral navy background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6usDx2ArfwSpMQwdtHccf4lG5oOUvl2ooy432wnQ3Sx5RwCXsuAl9sU9plNAfeKAm6GMGiq5nzna0Eo5wAl4je5nQvtc_HFdKHYcFj1WzciBmHR41uMovZ3JEsYtb6hCFR5nuOKZVng0Bhnv_K93Fv1DFPlwIAtm6jhMTXl8UPXv3TO3PaEKs71EQl_rR1lSADe3CiqwZfPGYrNlqUatblSIk1-aQDF6nZZaWMW4TS7NZPmzze2juFEYP8kzEGQXbsY6iR96CuCVA"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Elena Rodriguez</h4>
+<div class="flex gap-4 mt-1">
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Fare: <span class="text-on-surface">$98.50</span></span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Attendance: <span class="text-primary">85%</span></span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+<!-- Passenger Item -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-4 hover:bg-surface-container-high transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest overflow-hidden p-1 border border-outline-variant/20">
+<img alt="Passenger avatar" class="w-full h-full object-contain" data-alt="minimalist aesthetic 3D clay doll-head avatar of a bearded man with a beanie on a neutral navy background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuEURsHVtbSMB6morg5YJTpF2PFlo5TcJTvEmQfupj3XyGQ2pXY_GK3s9sKGKJhMaVBz9EhBCdPknlXol9TWCbITP-_27BWJdpV6LBcN3SW-UJNoop-AIxalgpI0Dp3ztEnIqIP4LI2zIxrZ0OdkdmMlr8XDKD3pAlAzWbBkayhYHsLTryXy49uoxVw8cUQ_zQ07TsnFEhHlIbsSlL5eYeE7dxpZ3LHdIaX2Y2tIvn_sL1Byh7yUN4qmNNjwySQvIai66Y-YEuTkbw"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Sam Wilson</h4>
+<div class="flex gap-4 mt-1">
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Fare: <span class="text-on-surface">$115.20</span></span>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Attendance: <span class="text-primary">92%</span></span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 bg-[#0c1324]/90 backdrop-blur-2xl rounded-t-[1.5rem] shadow-[0px_-8px_20px_rgba(12,19,36,0.8)]">
+<div class="bg-gradient-to-r from-transparent via-[#3c4a42]/15 to-transparent h-[1px]"></div>
+<div class="flex justify-around items-center h-20 px-4 pb-safe">
+<div class="flex flex-col items-center justify-center text-[#bbcabf] px-4 py-2 hover:text-[#4edea3] transition-all">
+<span class="material-symbols-outlined" data-icon="event_note">event_note</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest mt-1">Daily Log</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bbcabf] px-4 py-2 hover:text-[#4edea3] transition-all">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest mt-1">History</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#bbcabf] px-4 py-2 hover:text-[#4edea3] transition-all">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest mt-1">Members</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#4edea3] bg-[#23293c] rounded-2xl px-4 py-2 shadow-[0_0_20px_rgba(78,222,163,0.05)]">
+<span class="material-symbols-outlined" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-['Inter'] text-[10px] font-medium uppercase tracking-widest mt-1">Reports</span>
+</div>
+</div>
+</nav>
+</body></html>

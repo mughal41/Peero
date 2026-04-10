@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Peero",
+    "slug": "peero",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/app-icon.png",
+    "scheme": "peero",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carpool.peero"
+    },
+    "android": {
+      "package": "com.carpool.peero",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/home-icon.png",
+        "backgroundColor": "#0c1324"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/home-icon.png",
+          "imageWidth": 140,
+          "resizeMode": "contain",
+          "backgroundColor": "#0c1324"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "51d44ff7-8c81-4580-9d71-c5404ba3bfee"
+      }
+    }
+  }
+}
